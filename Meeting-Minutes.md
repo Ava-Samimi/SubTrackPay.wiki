@@ -1,7 +1,7 @@
-📝 Meeting Minutes #! – SubTrackPay
+📝 Meeting Minutes #1 – SubTrackPay
 
 📅 Meeting Info
-	•	Date: December 29, 2025 from 2pm-4pm
+	•	Date: December 20, 2025 from 2pm-4pm
 	•	Project: SubTrackPay
 	•	Type: Project Sync & Planning
 	•	Location: Online/Discord
@@ -81,12 +81,7 @@ Review project progress, confirm core features, and plan next steps while ensuri
 
 💡 Key Discussion Points
 
-📌 Project Overview
-SubTrackPay is a full-stack subscription and billing management application that helps businesses track:
-	•	Customers 👤
-	•	Subscriptions & packages 📦
-	•	Billing cycles (monthly / yearly) 📆
-	•	Payment status (paid / unpaid) 💳
+
 
 ⸻
 
@@ -100,20 +95,31 @@ SubTrackPay is a full-stack subscription and billing management application that
 
 
 
-## Meeting #1  — 12/20/2025 4:00-6:00 PM
+## Meeting #2  — 12/25/2025 4:00-6:00 PM
 
-## Agreed on the topic of proposal
+## Agreed on a subliminal change in the proposal
 
-SubTrackPay is a full-stack web application designed to help streaming companies manage recurring services and future product offerings throughout the entire billing lifecycle. It centralizes customer data, service packages, subscriptions, and payments, allowing teams to easily track active subscriptions, billing plans (monthly or annual), and payment status (paid or unpaid) for each customer.
+we made a slight modification from the project description, instead of being a web application for customer to track their subscriptions and  bills (which is a quite simple project) We decided to make it a little more complex and interesting. We decided to :SubTrackPay is a full-stack subscription and billing management application that helps businesses track:
+	•	Customers 👤
+	•	Subscriptions & packages 📦
+	•	Billing cycles (monthly / yearly) 📆
+	•	Payment status (paid / unpaid) 💳
 
+👥 Attendees
+ - Ava Samimi |40048117 | Ava-Samimi 
+ - Mustafa Mohamed | 40201893 | Mustafa-M422
 
+👥 Absent
+ - Nobody
+
+:computer: Note Taker: Ava Samimi on GoodleDoc 
 # Team Division 
 
 Since we are only 2 people we agreed that we would all contribute to the Frontend, Full Stack, Backend, Devops, Testers, Main Debugger and documentation. 
 
 # Next task 
-* Ava to complete ReadMe
-* Mostafa to complete Wiki, Diagrams and Personas 
+* Ava to complete ReadMe and user story in the same format that the prof wants.
+* Mostafa to complete Wiki, Change existing Diagrams to fit new project  and Personas 
 * Ava & Mostafa work on issue stories
 
 During the first meeting we also decided to write the project proposal together on Discord video with the help of GoogleDoc. 
