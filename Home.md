@@ -8,13 +8,13 @@
 - Mostafa Mohamed — 40201893  
 
 ## Project Summary
-SubTrackPay is a local-first web application that allows users to track recurring subscriptions and bills, calculate monthly spending, and receive reminders for upcoming renewals or overdue payments.
+SubstrackPay is a full-stack web application that helps a streaming company manage recurring services, products for future clients with their billing lifecycle, subscritions, payments and future channels purchases. It centralizes the data model around Customers, Packages/Services, Subscriptions, and Payments, making it easy to track who is subscribed to what, what billing plan they are on (monthly / annual), and whether each expected payment has been completed (paid / unpaid).
 
-The project emphasizes transparency, privacy, and explicit user control by avoiding bank integrations and third-party services. Users manually define subscriptions and billing cycles, making costs and renewal logic easy to understand.
+The system is built with a clear separation between a Node.js + Express REST API and a React (Vite) frontend, backed by a PostgreSQL database using Prisma for migrations and typed database access. The goal is to provide a realistic production-style project structure with clean CRUD endpoints, validation, and predictable local setup through Docker Compose.
 
-A key innovation of SubTrackPay is its **Synthetic Data Engine**, which generates realistic subscription and billing activity for testing, analytics, and demonstrations without using real financial data.
+On top of basic record management, the app includes an analytics layer that performs statistical calculations from the stored data to generate useful insights such as revenue summaries, subscription counts, payment performance, overdue/unpaid totals, and trend-style metrics over time. These stats are designed to support dashboards and reporting features as the project grows.
 
-This Wiki serves as the **primary documentation** for engineering design, planning, risks, and decision-making for the SubTrackPay capstone project.
+This project is containerized with Docker Compose to ensure consistent setup and easy local development.
 
 ---
 
@@ -30,3 +30,4 @@ This Wiki serves as the **primary documentation** for engineering design, planni
 - [[Security]]
 - [[Legal & Ethical Issues]]
 - [[Iteration & Release Notes]]
+- [[Meeting Minutes]]
