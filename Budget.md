@@ -17,19 +17,6 @@ SubTrackPay is designed to be low-cost using open-source tooling and free tiers.
 
 ---
 
-## Optional Small-Scale Deployment Budget (Conceptual)
-If deployed as a small SaaS proof-of-concept:
-
-| Category | Example | Estimated Monthly Cost |
-|---|---|---:|
-| App hosting | Small cloud VM / container hosting | $10–$25 |
-| Database hosting | Managed Postgres (basic tier) | $15–$40 |
-| Monitoring | Logs/metrics basic tier | $0–$20 |
-| Domain + SSL | Domain registration | $1–$2 |
-| Total |  | **~$25–$85/month** |
-
----
-
 ## Notes
 - Actual costs vary by provider and scale.
 - The capstone objective is engineering quality and architecture, not commercial deployment.
