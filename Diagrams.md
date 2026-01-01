@@ -1,8 +1,9 @@
 ---
 ## Architecture Diagram
 
+
 <img
-  src="https://github.com/user-attachments/assets/db435b87-1b70-4e0b-b35c-99d8bf1c0f72"
+src="https://github.com/user-attachments/assets/78739bc5-ae9e-44f6-b619-3669eaf6d6cc"
   alt="Architecture Diagram"
   style="max-width: 100%; height: auto;" />
 
@@ -12,8 +13,9 @@
 
 ## Entity–Relationship Diagram
 
+
 <img
-  src="https://github.com/user-attachments/assets/3c07cd90-be52-4148-a33f-b4df2237b522"
+ src="https://github.com/user-attachments/assets/cdfc30a2-e49e-43df-a1c4-31aee2b376ef"
   alt="Entity–Relationship Diagram"
   style="max-width: 100%; height: auto;" />
 
@@ -23,8 +25,9 @@
 
 ## Class Diagram
 
+
 <img
-  src="https://github.com/user-attachments/assets/037e9b0f-07f3-42d0-bafe-87be7b9e312d"
+src="https://github.com/user-attachments/assets/6b4fcc93-8c48-4c06-ba1d-ae7374f41b32"
   alt="Class Diagram"
   style="max-width: 100%; height: auto;" />
 
