@@ -1,6 +1,6 @@
 # Welcome to Ava’s Diary 🌱
-My personal dev journal
-A quick log of my progress, lessons learned, and the challenges I’m turning into wins while building this project
+* My personal dev journal
+* A quick log of my progress, lessons learned, and the challenges I’m turning into wins while building this project
 
 ********
 
