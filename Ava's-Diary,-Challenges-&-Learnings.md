@@ -14,3 +14,6 @@
 ********
 
 * It was my first time using GitHub Projects to create and link Issues, so it took longer than expected to figure out the workflow (assigning tasks, adding labels, and moving them on the board), but it really helped keep everything organized and trackable.
+
+
+* Docker was another big learning curve for me. Setting up containers and getting everything to run smoothly (especially networking/ports and the database connection) took a lot of trial and error, but once it worked, it made the project much easier to run consistently on any machine.
