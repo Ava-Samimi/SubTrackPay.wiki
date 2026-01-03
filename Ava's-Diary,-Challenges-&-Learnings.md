@@ -17,3 +17,13 @@
 
 
 * Docker was another big learning curve for me. Setting up containers and getting everything to run smoothly (especially networking/ports and the database connection) took a lot of trial and error, but once it worked, it made the project much easier to run consistently on any machine.
+
+*********
+
+# 1/3/2026
+* I spent 2 days figuring out why my Docker desktop stopped working like it did before. I used to be able to run the project any time until 2 days ago when it started giving me dumb mistakes about how db wouldnt connect. After a lot of research on the internet I finally got the answer that I jad some unclosed containers looming in the back and causing problems. So I closed them down with the nee docker commands I found in the Docker documentation and google. So now I can test the project locally again.
+
+* I am not sure if doing the projects like this one is useful, because the node.js application is almost all over once it is installed. I find that adding the code is the easiest part. That is why I had to redo everything so many time when first installing everything. Setting up the node was the hardest part. I think more of a focus should be on installing stuff and not just code.
+
+
+* It took me so long to understand to put what where. I guess it is a learning process. It is much easier when there are several people in the project. Last tome everything was set up by other people and I had to provide code which always worked the first time they tried it.
