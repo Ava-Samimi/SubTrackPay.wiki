@@ -27,3 +27,10 @@
 
 
 * It took me so long to understand to put what where. I guess it is a learning process. It is much easier when there are several people in the project. Last tome everything was set up by other people and I had to provide code which always worked the first time they tried it.
+
+*********
+
+# 1/5/2026
+* Last night I went through all the code we did so far. I think that we might have forgotten some things. We will beed to add some extra fields in the DB tables. I am also finding the need to make functions for the css that are reapting for no reason. It was fine in the beggining but having same css files for each entity in the model is not good. It becomes messy. So i am looking forward to take some of that code out in the release 2
+
+* I am wondering if the projects on github can get really popular like people on Ig. If they get enough stars and follows do they get featured and shared. I do get some prohects in my feed here every day. But not easy to follow every single one of them or what they mean.
