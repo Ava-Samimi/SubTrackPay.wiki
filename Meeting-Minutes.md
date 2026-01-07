@@ -1,130 +1,212 @@
-📝 Meeting Minutes #1 – SubTrackPay
 
-📅 Meeting Info
-	•	Date: December 20, 2025 from 2pm-4pm
-	•	Project: SubTrackPay
-	•	Type: Project Sync & Planning
-	•	Location: Online/Discord
+---------------
+## 📅 Meeting #1 – Project Kickoff & Proposal
+**Date:** December 20, 2025  
+**Time:** 2:00 PM – 4:00 PM  
+**Location:** Online (Discord)  
+**Type:** Project Sync & Planning  
 
-⸻
-***
+### 👥 Attendees
+- Ava Samimi | 40048117 | Ava-Samimi  
+- Mustafa Mohamed | 40201893 | Mustafa-M422  
 
+### 👥 Absent
+- None
 
-👥 Attendees
- - Ava Samimi |40048117 | Ava-Samimi 
- - Mustafa Mohamed | 40201893 | Mustafa-M422
+### 🧾 Note Taker
+- Ava Samimi (Google Docs)
 
-👥 Absent
- - Nobody
+---
 
-:computer: Note Taker: Ava Samimi on GoodleDoc 
+### 🎯 Objectives
+- Finalize project topic
+- Agree on initial scope
+- Select official tech stack
 
+---
 
+### 📝 Key Decisions
+- **Project Topic Defined:**  
+  *SubTrackPay* — a web application for tracking recurring subscriptions and bills (monthly, yearly, or custom cycles).
+- Decision to include a **Synthetic Data Engine** to generate realistic subscription and billing data for demos and testing.
+- Official tech stack agreed upon.
 
-:ballot_box_with_check: :hammer_and_pick: : 
-* Figure out the topic 
-SubTrack Pay is a web application for tracking recurring subscriptions and bills (monthly,
-yearly, or custom cycles), recording payments, and analyzing spending patterns over time.
-To support realistic demos and robust testing without using private financial data, the
-system includes a Synthetic Data Engine that generates subscription events and billing
-activity across many services including payment failures and retries.
-* figured out Official Tech Stack Agreed 
+---
 
+### 🛠️ Official Tech Stack (Initial)
 
+#### Backend
+- Node.js
+- Express
+- Prisma ORM
+- PostgreSQL
 
-:open_book:📝 Notes
+#### Frontend
+- React (Vite)
 
-* We agreed on the  project idea and completed the proposal together, available now on README.
-***
+#### DevOps & Quality
+- Docker Compose
+- GitHub Actions (CI)
+- Jest + Supertest
+- Structured logging & metrics
 
-## Official Tech Stack Agreed upon (subject to evolution)
+---
 
-# Backend
-* Node.js
-* Express
-* Prisma (ORM)
-* PostgreSQL
+### 📌 Task Allocation
+- **Ava:** README, proposal formatting, user stories  
+- **Mustafa:** Wiki, diagrams, personas  
+- **Both:** Environment setup
 
-# Frontend
-* React (Vite)
+---
 
-# DevOps & Quality
-* Docker Compose
-* GitHub Actions (CI)
-* Jest + Supertest (API testing)
-* Logging + metrics (via structured logs)
+### 🔧 Progress After Meeting (Linked to Commits)
+- Repository initialized
+- Initial README committed  
+- Core entities identified (Customer, Package, Subscription, Payment)
 
-# Team Division 
+📎 Related commits:
+- `Update README.md`
+- `Add files via upload`
+- `Create txt.txt`
 
-Since we are only 2 people we agreed that we would all contribute to the Frontend, Full Stack, Backend, Devops, Testers, Main Debugger and documentation. 
+---
 
-# Next task 
-* Ava to complete ReadMe, User stories
-* Mostafa to complete Wiki, Diagrams and Personas and user stories 
-* And both set up the environment
+## 📅 Meeting #2 – Scope Refinement & Proposal Update
+**Date:** December 25, 2025  
+**Time:** 4:00 PM – 6:00 PM  
+**Location:** Online (Discord)
 
+---
 
-   
+### 🎯 Objective
+Refine project scope to increase complexity and align with capstone expectations.
 
-***
+---
 
+### 📝 Key Decisions
+- Shift from a **simple personal tracker** to a **business-oriented subscription & billing platform**
+- Updated project description to support:
+  - Customers 👤
+  - Subscriptions & Packages 📦
+  - Billing cycles 📆
+  - Payment status & history 💳
 
+---
 
+### 📌 Task Allocation
+- **Ava:** Update README and user stories (professor format)
+- **Mustafa:** Update Wiki, revise diagrams, personas
+- **Both:** Issue planning
 
-⸻
+---
 
-🎯 Meeting Goal
+### 🔧 Progress After Meeting (Linked to Commits)
+- README updated to reflect new scope
+- Wiki structure expanded
+- CI groundwork prepared
 
-Review project progress, confirm core features, and plan next steps while ensuring team alignment 🤝
+📎 Related commits:
+- `Update README.md`
+- `Merge pull request #38 from Ava-Samimi/feature/update-commit`
 
-⸻
+---
 
-💡 Key Discussion Points
+## 📅 Meeting #3 – Authentication & Client Flow Planning
+**Date:** January 3, 2026  
+**Time:** 3:00 PM – 5:00 PM  
+**Location:** Online (Discord)
 
+---
 
+### 🎯 Objective
+Plan authentication flow and client–server security model.
 
-⸻
+---
 
-🔧 Current Progress
-	•	GitHub repository and structure created ✅
-	•	Core entities identified (Customer, Package, Subscription, Payment)
-	•	Initial issues and Wiki setup completed 📚
+### 📝 Key Decisions
+- Use **Firebase Authentication** for client login
+- Protect API routes using Firebase token verification
+- Introduce AuthGate on frontend
+- Centralize logout functionality
 
+---
 
+### 🔧 Progress After Meeting (Linked to Commits)
+📎 Related commits:
+- `Introduce Firebase authentication guard for API`
+- `Add AuthGate and Firebase token auth for client requests`
+- `Add client login page and hook into auth flow`
+- `Add reusable logout button component`
+- `Add logout action to entity pages`
 
+---
 
+## 📅 Meeting #4 – Synthetic Data Engine & CI Integration
+**Date:** January 5, 2026  
+**Time:** 2:00 PM – 4:00 PM  
+**Location:** Online (Discord)
 
+---
 
-## Meeting #2  — 12/25/2025 4:00-6:00 PM
+### 🎯 Objective
+Finalize approach for realistic testing, demos, and CI quality control.
 
-## Agreed on a subliminal change in the proposal
+---
 
-we made a slight modification from the project description, instead of being a web application for customer to track their subscriptions and  bills (which is a quite simple project) We decided to make it a little more complex and interesting. We decided to :SubTrackPay is a full-stack subscription and billing management application that helps businesses track:
-	•	Customers 👤
-	•	Subscriptions & packages 📦
-	•	Billing cycles (monthly / yearly) 📆
-	•	Payment status (paid / unpaid) 💳
+### 📝 Key Decisions
+- Implement a **Synthetic Data Seeder** for subscriptions and payments
+- Enable payment failures, retries, and due-date logic
+- Add GitHub Actions CI for linting and validation
 
-👥 Attendees
- - Ava Samimi |40048117 | Ava-Samimi 
- - Mustafa Mohamed | 40201893 | Mustafa-M422
+---
 
-👥 Absent
- - Nobody
+### 🔧 Progress After Meeting (Linked to Commits)
+📎 Related commits:
+- `Implement synthetic data seeder core`
+- `Add seeder entry scripts and dependencies`
+- `Configure Docker seeder for synthetic data initialization`
+- `Add payments-due generation and validation`
+- `Add GitHub Actions CI for lint`
+- `Fix CI: remove npm cache (no root lockfile)`
 
-:computer: Note Taker: Ava Samimi on GoodleDoc 
-# Team Division 
+---
 
-Since we are only 2 people we agreed that we would all contribute to the Frontend, Full Stack, Backend, Devops, Testers, Main Debugger and documentation. 
+## 📅 Meeting #5 – UI Refinement & UX Polish
+**Date:** January 7, 2026  
+**Time:** 4:30 PM – 5:30 PM  
+**Location:** Online (Discord)
 
-# Next task 
-* Ava to complete ReadMe and user story in the same format that the prof wants.
-* Mostafa to complete Wiki, Change existing Diagrams to fit new project  and Personas 
-* Ava & Mostafa work on issue stories
+---
 
-During the first meeting we also decided to write the project proposal together on Discord video with the help of GoogleDoc. 
+### 🎯 Objective
+Improve frontend usability and consistency.
 
-## Next Meeting 12/24/2024 at 3:00-5:00 pm
+---
 
+### 📝 Key Decisions
+- Refactor login page styling
+- Improve visual consistency
+- Separate styling from logic
 
+---
 
+### 🔧 Progress After Meeting (Linked to Commits)
+📎 Related commits:
+- `feat(login): add centered login layout`
+- `refactor(login): extract styles into reusable object`
+- `style(login): apply dark theme card design and input styling`
+
+---
+
+## 📌 Overall Project Status
+- Authentication flow complete ✅
+- Synthetic data engine implemented ✅
+- CI pipeline active ✅
+- UI refactor in progress ✅
+- Wiki & documentation actively maintained 📚
+
+---
+
+## 📅 Next Planned Meeting
+**Date:** January 7, 2026  After the progress meeting. 
+**Focus:** Testing strategy, API validation, and milestone review
