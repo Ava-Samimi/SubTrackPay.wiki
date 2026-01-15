@@ -46,3 +46,15 @@
 * Initially, we deleted the PR related to this feature, but we decided to add it back since it’s a nice feature that we plan to properly handle and improve for Release 2.
 
 * For now i have provided a dummy account. Username: [fake@hotmail.com](mailto:fake@hotmail.com) Password: fake123
+
+*********
+
+# 1/15/2026
+
+* OK, we took a few days off. We had a great meeting online with the teacher and the TA. Finally I felt we are on the richt traclé I showed the feateures and spoke about what a re we going to do next
+
+* I really think the feedback is needed all along because student often have doubts about what are they doing. This way I get new wave of confidence. Me and my partner both needed it.
+
+* I am sper happy that both my partner and me we succeeded in coordinating the use of github. It is funny that over the holidays I watched Back to the future (one of my favorite movies of all time - all 3) and as they went back and forth the time they changed what was hapoenning and they had to think if what they change would affect what was already done. Hust like us with git hub lollllll.
+
+* anyway we are back to the project and now we should work on the issues we have opened
