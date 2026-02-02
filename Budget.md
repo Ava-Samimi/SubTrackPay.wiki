@@ -13,10 +13,12 @@ SubTrackPay is designed to be low-cost using open-source tooling and free tiers.
 | Database | Postgres (local container) | $0 |
 | Tooling | Prisma, Node, React, Vite | $0 |
 | Testing | Jest, Supertest | $0 |
-| Total |  | **$0** |
+| Deployment Hosting | Linux/Ubuntu | 14$ |
+| Total |  | **$14** |
 
 ---
 
 ## Notes
 - Actual costs vary by provider and scale.
 - The capstone objective is engineering quality and architecture, not commercial deployment.
+
