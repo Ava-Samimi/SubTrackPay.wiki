@@ -141,7 +141,7 @@ To support domain routing and HTTPS, Nginx was introduced to:
 The final routing layout is:
 - https://subtrackpay.com/ → frontend (internal)
 
-https://subtrackpay.com/api/... → API (internal)
+- https://subtrackpay.com/api/... → API (internal)
 
 - This made the app work consistently under the domain and removed local-only assumptions.
 
