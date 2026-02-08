@@ -89,3 +89,73 @@ Key technical outcome:
 > rather than from external CLI-only operations.
 
 ---
+
+# 3. Deployment to subtrackpay.com (Points 1–6)
+
+### 1) Initial Objective
+Deploy **SubTrackPay** from a localhost-only setup to a publicly accessible production deployment under:
+
+- **https://subtrackpay.com**
+
+This required moving away from direct port access and localhost assumptions toward domain-based routing and HTTPS.
+
+---
+
+### 2) Core Architectural Changes Required for Deployment
+Moving to a real domain revealed several local-only assumptions that had to be corrected:
+
+- API calls could no longer rely on `localhost` or Docker-only hostnames (`http://api`)
+- HTTPS required eliminating mixed-content (HTTP calls from an HTTPS page)
+- Traffic needed a single public entry point with controlled routing
+
+---
+
+### 3) API Path Wiring Changes
+Initially, the frontend used API bases such as:
+
+- `http://localhost:3001`
+- `http://api`
+
+These fail in production because:
+- browsers can’t resolve Docker service names
+- mixed HTTP/HTTPS requests are blocked
+- hardcoded ports bypass the reverse proxy
+
+**Solution:**
+- Standardized the frontend API base to a relative path:
+
+```env
+VITE_API_BASE_URL=/api
+
+### 4) Introducing Nginx as Reverse Proxy
+
+To support domain routing and HTTPS, Nginx was introduced to:
+- terminate TLS (HTTPS)
+- provide one public entry point on 80/443
+- route paths to internal services:
+/ → frontend
+/api/ → backend API
+
+- eliminate direct public exposure of internal service ports
+
+### 5) Final Production Routing Model
+
+The final routing layout is:
+- https://subtrackpay.com/ → frontend (internal)
+
+https://subtrackpay.com/api/... → API (internal)
+
+- This made the app work consistently under the domain and removed local-only assumptions.
+
+### 6) Docker Networking Adjustments for Security
+
+- To prevent public access to internal services, Docker port exposure was tightened:
+API bound to localhost only:
+- 127.0.0.1:3001:3001
+
+Web dev server bound to localhost only:
+- 127.0.0.1:5173:5173
+
+- Postgres no longer published publicly (internal Docker network only)
+
+- This ensured that only Nginx (80/443) is public-facing.
