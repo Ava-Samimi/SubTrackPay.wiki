@@ -123,8 +123,6 @@ These fail in production because:
 
 **Solution:**
 - Standardized the frontend API base to a relative path:
-
-```env
 VITE_API_BASE_URL=/api
 
 ### 4) Introducing Nginx as Reverse Proxy
